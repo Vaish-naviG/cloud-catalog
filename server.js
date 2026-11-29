@@ -1,9 +1,13 @@
 
 const express = require('express');
+const path = require('path');
+
 const app = express();
 
-// Serve HTML files
-app.use(express.static('public'));
+// Serve homepage explicitly
+app.get('/', (req, res) => {
+    res.sendFile(path.join(__dirname, 'public', 'index.html'));
+});
 
 // API 1: Cloud Services
 app.get('/api/services', (req, res) => {
@@ -46,10 +50,8 @@ app.get('/api/status', (req, res) => {
     });
 });
 
-// Port configuration
 const PORT = process.env.PORT || 8080;
 
-// Start server
 if (require.main === module) {
     app.listen(PORT, () => {
         console.log(`Server running on port ${PORT}`);
