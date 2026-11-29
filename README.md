@@ -24,4 +24,5 @@ The application uses port 8080 when it runs locally because the server defines 8
 
 ## Deployment
 - **GitHub Repository:** https://github.com/Vaish-naviG/cloud-catalog
+-  **Live Website (Vercel):** https://cloud-catalog-git-main-vaishnavi-86d8.vercel.app/
 - **Platform:** Vercel
